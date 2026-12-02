@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "DokiDokiFantasia";
+  src: url("public/fonts/DokiDokiFantasia.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "PopRumKiwi-Telop";
+  src: url("public/fonts/PopRumKiwi-Telop.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "LightNovelPOPv2";
+  src: url("public/fonts/LightNovelPOPv2.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "RampartOne-Regular";
+  src: url("public/fonts/RampartOne-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "TsukuhouShogoMin-OFL";
+  src: url("public/fonts/TsukuhouShogoMin-OFL.ttf") format("truetype");
+}
+
+@theme {
+  --font-doki-doki-fantasia: "DokiDokiFantasia", sans-serif;
+  --font-pop-rum-kiwi: "PopRumKiwi-Telop", sans-serif;
+  --font-light-novel-pop-v2: "LightNovelPopv2", sans-serif;
+  --font-rampart-one-regular: "RampartOne-Regular", sans-serif;
+  --font-tsukuhou-shogo-min: "TsukuhouShogoMin-OFL", sans-serif;
+}

@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+html {
+  scrollbar-gutter: stable;
+}
+
+.gallery-background {
+  background-image: linear-gradient(to bottom, transparent 55%, #fff 82%, #fff 100%), url("/images/bg2.png");
+}
+
+@media (min-width: 48rem) {
+  .gallery-background {
+    background-image: linear-gradient(to bottom, transparent 45%, rgba(255, 255, 255, 0.35) 65%, #fff 85%, #fff 100%), url("/images/bg2.png");
+  }
+}
+
+.image-viewer-overlay {
+  animation: image-viewer-fade-in 180ms ease-out both;
+}
+
+.image-viewer-image {
+  animation: image-viewer-zoom-in 360ms cubic-bezier(0.16, 1, 0.3, 1) both;
+  border-radius: 1rem;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.4);
+}
+
+@keyframes image-viewer-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes image-viewer-zoom-in {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.carousel-track {
+  animation: carousel-scroll 28s linear infinite;
+}
+
+.carousel-track:hover {
+  animation-play-state: running;
+}
+
+@keyframes carousel-scroll {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .carousel-track,
+  .image-viewer-overlay,
+  .image-viewer-image {
+    animation: none;
+  }
+}
+
+@font-face {
+  font-family: 'DokiDokiFantasia';
+  src: url('/fonts/DokiDokiFantasia.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'PopRumKiwi-Telop';
+  src: url('/fonts/PopRumKiwi-Telop.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'LightNovelPOPv2';
+  src: url('/fonts/LightNovelPOPv2.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'RampartOne-Regular';
+  src: url('/fonts/RampartOne-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'TsukuhouShogoMin-OFL';
+  src: url('/fonts/TsukuhouShogoMin-OFL.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-doki-doki-fantasia: "DokiDokiFantasia", sans-serif;
+  --font-pop-rum-kiwi: "PopRumKiwi-Telop", sans-serif;
+  --font-light-novel-pop-v2: "LightNovelPopv2", sans-serif;
+  --font-rampart-one-regular: "RampartOne-Regular", sans-serif;
+  --font-tsukuhou-shogo-min: "TsukuhouShogoMin-OFL", sans-serif;
+}
