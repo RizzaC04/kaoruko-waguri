@@ -77,13 +77,13 @@ export default function App() {
           <div className="mb-6 flex flex-row items-center justify-between gap-2">
             <Link
               to="/"
-              className="font-pop-rum-kiwi inline-flex w-fit items-center whitespace-nowrap rounded-full border-2 border-white bg-pink-300 px-3 py-1.5 text-xs font-bold text-white shadow-lg shadow-pink-400/40 transition-shadow hover:shadow-pink-500/60 md:px-4 md:py-2 md:text-sm"
+              className="font-pop-rum-kiwi inline-flex w-fit items-center whitespace-nowrap rounded-full border-2 border-white bg-pink-300 px-3 py-1.5 text-xs font-bold text-white shadow-lg shadow-pink-400/40 transition-shadow hover:shadow-pink-500/60 md:px-4 md:py-2"
             >
-              ← Back home
+              ← Back
             </Link>
 
             <nav className="flex flex-wrap items-center justify-end gap-2 text-[10px] font-bold text-white sm:gap-3 sm:text-xs md:text-sm">
-              <Link to="/about-kaoruko" className="font-pop-rum-kiwi whitespace-nowrap rounded-full border-2 border-white bg-pink-300 px-3 py-1.5 text-xs shadow-lg shadow-pink-400/40 md:px-4 md:py-2">About</Link>
+              <Link to="/about-kaoruko" className="font-pop-rum-kiwi whitespace-nowrap rounded-full border-2 border-white bg-pink-300 px-3 py-1.5 text-xs shadow-lg shadow-pink-400/40 transition-shadow hover:shadow-pink-500/60 md:px-4 md:py-2">About</Link>
             </nav>
           </div>
 

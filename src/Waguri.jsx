@@ -95,7 +95,7 @@ export default function App() {
               </h1>
               <nav className="ml-auto flex shrink-0 translate-y-1.5 items-center justify-end gap-0.5 text-white text-[8px] font-pop-rum-kiwi font-bold max-[320px]:flex-col max-[320px]:items-end sm:translate-y-0 sm:gap-3 sm:text-xs md:gap-8 md:mx-5">
                 <Link to="/about-kaoruko" 
-                  className="whitespace-nowrap rounded-lg border border-white bg-pink-300 px-1 py-0.5 max-[380px]:px-1.5 text-[8px] leading-none text-white shadow-lg shadow-pink-400/50 transition-shadow hover:shadow-pink-500/90 sm:rounded-2xl sm:border-2 sm:px-2 sm:py-1.5 sm:text-[10px] md:text-xs">About Kaoruko</Link>
+                  className="whitespace-nowrap rounded-lg border border-white bg-pink-300 px-1 py-0.5 max-[380px]:px-1.5 text-[8px] leading-none text-white shadow-lg shadow-pink-400/50 transition-shadow hover:shadow-pink-500/90 sm:rounded-2xl sm:border-2 sm:px-2 sm:py-1.5 sm:text-[10px] md:text-xs">About</Link>
                 <Link to="/relationships" 
                   className="whitespace-nowrap rounded-lg border border-white bg-pink-300 px-1 py-0.5 max-[380px]:px-1.5 text-[8px] leading-none text-white shadow-lg shadow-pink-400/50 transition-shadow hover:shadow-pink-500/90 sm:rounded-2xl sm:border-2 sm:px-2 sm:py-1.5 sm:text-[10px] md:text-xs">Relationships</Link>
               </nav>
